@@ -1,0 +1,47 @@
+:root {
+    --brand: #1F2A44;
+    --accent: #E85D3A;
+    --light: #F7F7F9;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--light);
+    color: #222;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+
+}
+
+section {
+    scroll-margin-top: 56px;
+}
+
+.navbar {
+    background-color: var(--brand);
+}
+
+.btn-coffee {
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-color: #fff;
+    --bs-btn-hover-bg: #C94A2B;
+    --bs-btn-hover-border-color: #C94A2B;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #C94A2B;
+    --bs-btn-active-border-color: #C94A2B;
+    --bs-btn-active-color: #fff;
+}
+
+.hero {
+    min-height: 90vh;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("../assets/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
