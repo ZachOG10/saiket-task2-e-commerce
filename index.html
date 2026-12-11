@@ -30,6 +30,11 @@
                         <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
                         <li class="nav-item"><a class="nav-link" href="#newsletter">Newsletter</a></li>
                         <li class="nav-item ms-md-3">
+                            <li class="nav-item ms-md-2">
+                                <button id="themeToggle" type="button" class="nav-link" aria-label="Toggle dark mode">
+                                    <i class="bi bi-moon-stars-fill fs-5"></i>
+                                </button>
+                            </li>
                             <a class="nav-link position-relative" href="#products" aria-label="Shopping cart">
                                 <i class="bi bi-cart3 fs-5"></i>
                                 <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
@@ -44,7 +49,7 @@
     <main>
         <section id="home" class="hero d-flex align-items-center text-white text-center">
             <div class="container py-5">
-                <span class="badge bg-warning text-dark mb-3">New season sale: up to 30% off</span>
+                <span class="badge bg-warning text-dark mb-3">New season sale: up to 35% off</span>
                 <h1 class="display-3 fw-bold">Let's make you glow differently in the room</h1>
                 <p class="lead mb-4">Quality products, fast delivery, and easy returns, all in one place.</p>
                 <a href="#products" class="btn btn-coffee btn-lg px-5 me-2">Shop now</a>
@@ -60,10 +65,10 @@
                 <div class="row g-4">
                     <div class="col-6 col-lg-3">
                         <div class="card product-card h-100">
-                            <div class="ratio ratio-1x1 position-relative">
-                                <img src="assets/product-1.jpg" alt="Vitamin C serum bottle">
+                            <div class="ratio ratio-1x1">
+                                <img src="assets/product-1.jpg" alt="Vitamin C serum bottle" loading="lazy">
                             </div>
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-33%</span>
                             <div class="card-body d-flex flex-column">
                                 <h3 class="h6 card-title">Vitamin C Serum</h3>
                                 <div class="stars mb-2">
@@ -74,11 +79,11 @@
                                     <i class="bi bi-star-half"></i>
                                 </div>
                                 <p class="mb-3">
-                                    <span class="price">₦12,000</span>
+                                    <span class="price">₦10,000</span>
                                     <del class="old-price ms-1">₦15,000</del>
                                 </p>
                                 <button type="button" class="btn btn-coffee mt-auto add-to-cart"
-                                        data-name="Vitamin C Serum" data-price="12000">
+                                        data-name="Vitamin C Serum" data-price="10000">
                                     <i class="bi bi-cart-plus"></i> Add to cart
                                 </button>
                             </div>
@@ -88,7 +93,7 @@
                     <div class="col-6 col-lg-3">
                         <div class="card product-card h-100">
                             <div class="ratio ratio-1x1">
-                                <img src="assets/product-2.jpg" alt="Hydrating moisturizer jar">
+                                <img src="assets/product-2.jpg" alt="Hydrating moisturizer jar" loading="lazy">
                             </div>
                             <div class="card-body d-flex flex-column">
                                 <h3 class="h6 card-title">Hydrating Moisturizer</h3>
@@ -100,10 +105,10 @@
                                     <i class="bi bi-star-fill"></i>
                                 </div>
                                 <p class="mb-3">
-                                    <span class="price">₦9,500</span>
+                                    <span class="price">₦12,500</span>
                                 </p>
                                 <button type="button" class="btn btn-coffee mt-auto add-to-cart"
-                                        data-name="Hydrating Moisturizer" data-price="9500">
+                                        data-name="Hydrating Moisturizer" data-price="12500">
                                     <i class="bi bi-cart-plus"></i> Add to cart
                                 </button>
                             </div>
@@ -113,9 +118,9 @@
                     <div class="col-6 col-lg-3">
                         <div class="card product-card h-100">
                             <div class="ratio ratio-1x1">
-                                <img src="assets/product-3.jpg" alt="Gentle foaming cleanser tube">
+                                <img src="assets/product-3.jpg" alt="Gentle foaming cleanser tube" loading="lazy">
                             </div>
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-15%</span>
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-22%</span>
                             <div class="card-body d-flex flex-column">
                                 <h3 class="h6 card-title">Gentle Cleanser</h3>
                                 <div class="stars mb-2">
@@ -126,11 +131,11 @@
                                     <i class="bi bi-star"></i>
                                 </div>
                                 <p class="mb-3">
-                                    <span class="price">₦6,800</span>
-                                    <del class="old-price ms-1">₦8,000</del>
+                                    <span class="price">₦7,800</span>
+                                    <del class="old-price ms-1">₦10,000</del>
                                 </p>
                                 <button type="button" class="btn btn-coffee mt-auto add-to-cart"
-                                        data-name="Gentle Cleanser" data-price="6800">
+                                        data-name="Gentle Cleanser" data-price="7800">
                                     <i class="bi bi-cart-plus"></i> Add to cart
                                 </button>
                             </div>
@@ -140,7 +145,7 @@
                     <div class="col-6 col-lg-3">
                         <div class="card product-card h-100">
                             <div class="ratio ratio-1x1">
-                                <img src="assets/product-4.jpg" alt="Sunscreen SPF 50 bottle">
+                                <img src="assets/product-4.jpg" alt="Sunscreen SPF 50 bottle" loading="lazy">
                             </div>
                             <div class="card-body d-flex flex-column">
                                 <h3 class="h6 card-title">Sunscreen SPF 50</h3>
@@ -165,7 +170,7 @@
             </div>
         </section>
 
-        <section id="benefits" class="py-5 bg-white">
+        <section id="benefits" class="py-5 bg-body">
             <div class="container">
                 <h2 class="section-title text-center mb-5">Why Shop With Us</h2>
 
@@ -215,7 +220,7 @@
                                 <blockquote class="mb-3">
                                     My skin feels softer after one week. The serum is my favourite.
                                 </blockquote>
-                                <p class="fw-bold mb-0">Mary Baba.</p>
+                                <p class="fw-bold mb-0">Mary Baba</p>
                                 <small class="text-muted">Verified buyer</small>
                             </div>
                         </div>
@@ -253,7 +258,7 @@
                                 <blockquote class="mb-3">
                                     Finally, a sunscreen that does not leave a white cast. I will reorder.
                                 </blockquote>
-                                <p class="fw-bold mb-0">Rose Daagi.</p>
+                                <p class="fw-bold mb-0">Rose Daagi</p>
                                 <small class="text-muted">Verified buyer</small>
                             </div>
                         </div>
@@ -323,6 +328,17 @@
             <p class="text-center small mb-0">© 2026 Natural Glow Store. All rights reserved.</p>
         </div>
     </footer>
+    
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+            <div class="toast-header">
+                <i class="bi bi-cart-check-fill text-success me-2"></i>
+                <strong class="me-auto">Added to cart</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div id="cartToastBody" class="toast-body"></div>
+        </div>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>

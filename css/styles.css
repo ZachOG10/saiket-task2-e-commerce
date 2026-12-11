@@ -1,7 +1,18 @@
 :root {
     --brand: #1F2A44;
-    --accent: #E85D3A;
-    --light: #F7F7F9;
+    --accent: #3F7A5C;
+    --accent-dark: #2F6048;
+    --page-bg: #F7F7F9;
+    --page-text: #222;
+    --price-color: #3F7A5C;
+    --title-color: #1F2A44;
+}
+
+[data-bs-theme="dark"] {
+    --page-bg: #12161F;
+    --page-text: #E6E8EE;
+    --price-color: #6FBF98;
+    --title-color: #FFFFFF;
 }
 
 html {
@@ -10,8 +21,8 @@ html {
 
 body {
     margin: 0;
-    background-color: var(--light);
-    color: #222;
+    background-color: var(--page-bg);
+    color: var(--page-text);
     font-family: Arial, sans-serif;
     line-height: 1.6;
 }
@@ -28,11 +39,11 @@ section {
     --bs-btn-bg: var(--accent);
     --bs-btn-border-color: var(--accent);
     --bs-btn-color: #fff;
-    --bs-btn-hover-bg: #C94A2B;
-    --bs-btn-hover-border-color: #C94A2B;
+    --bs-btn-hover-bg: var(--accent-dark);
+    --bs-btn-hover-border-color: var(--accent-dark);
     --bs-btn-hover-color: #fff;
-    --bs-btn-active-bg: #C94A2B;
-    --bs-btn-active-border-color: #C94A2B;
+    --bs-btn-active-bg: var(--accent-dark);
+    --bs-btn-active-border-color: var(--accent-dark);
     --bs-btn-active-color: #fff;
 }
 
@@ -47,7 +58,7 @@ section {
 
 .section-title {
     font-weight: 700;
-    color: var(--brand);
+    color: var(--title-color);
 }
 
 .product-card {
@@ -72,7 +83,7 @@ section {
 }
 
 .price {
-    color: var(--accent);
+    color: var(--price-color);
     font-weight: 700;
     font-size: 1.1rem;
 }
@@ -93,8 +104,8 @@ section {
     width: 72px;
     height: 72px;
     border-radius: 50%;
-    background-color: rgba(232, 93, 58, 0.12);
-    color: var(--accent);
+    background-color: rgba(63, 122, 92, 0.12);
+    color: var(--price-color);
     font-size: 1.8rem;
 }
 
@@ -106,9 +117,13 @@ section {
     max-width: 500px;
 }
 
+.newsletter .invalid-feedback {
+    color: #FFB4A8;
+}
+
 .form-control:focus {
     border-color: var(--accent);
-    box-shadow: 0 0 0 0.25rem rgba(232, 93, 58, 0.25);
+    box-shadow: 0 0 0 0.25rem rgba(63, 122, 92, 0.25);
 }
 
 footer {
