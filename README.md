@@ -3,8 +3,7 @@
 
 A responsive landing page for a skincare store, built as Task 2 of my Full Stack Development internship at Saiket Systems.
 
-**Live site:** https://YOUR-USERNAME.github.io/saiket-task-2-landing-page/
-
+**Live site:**  https://zachog10.github.io/saiket-task2-e-commerce/
 ![Landing page screenshot](assets/screenshot.png)
 
 ## Features
