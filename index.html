@@ -16,6 +16,13 @@
             <div class="container">
                 <a class="navbar-brand fw-bold" href="#home">Natural Glow Store</a>
 
+                <button type="button" class="nav-link position-relative order-md-last ms-auto me-2 ms-md-2 me-md-0"
+                        data-bs-toggle="offcanvas" data-bs-target="#cartPanel"
+                        aria-controls="cartPanel" aria-label="Open shopping cart">
+                    <i class="bi bi-cart3 fs-5"></i>
+                    <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+                </button>
+
                 <button class="navbar-toggler" type="button"
                         data-bs-toggle="collapse" data-bs-target="#navMenu"
                         aria-controls="navMenu" aria-expanded="false"
@@ -29,16 +36,10 @@
                         <li class="nav-item"><a class="nav-link" href="#benefits">Why Us</a></li>
                         <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
                         <li class="nav-item"><a class="nav-link" href="#newsletter">Newsletter</a></li>
-                        <li class="nav-item ms-md-3">
-                            <li class="nav-item ms-md-2">
-                                <button id="themeToggle" type="button" class="nav-link" aria-label="Toggle dark mode">
-                                    <i class="bi bi-moon-stars-fill fs-5"></i>
-                                </button>
-                            </li>
-                            <a class="nav-link position-relative" href="#products" aria-label="Shopping cart">
-                                <i class="bi bi-cart3 fs-5"></i>
-                                <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
-                            </a>
+                        <li class="nav-item ms-md-2">
+                            <button id="themeToggle" type="button" class="nav-link" aria-label="Toggle dark mode">
+                                <i class="bi bi-moon-stars-fill fs-5"></i>
+                            </button>
                         </li>
                     </ul>
                 </div>
@@ -328,7 +329,30 @@
             <p class="text-center small mb-0">© 2026 Natural Glow Store. All rights reserved.</p>
         </div>
     </footer>
-    
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartPanel" aria-labelledby="cartPanelLabel">
+        <div class="offcanvas-header border-bottom">
+            <h2 class="offcanvas-title h5" id="cartPanelLabel">Your Cart</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body d-flex flex-column">
+            <p id="cartEmpty" class="text-muted">Your cart is empty. Add something you love!</p>
+
+            <ul id="cartItems" class="list-unstyled mb-0"></ul>
+
+            <div class="mt-auto pt-3 border-top">
+                <div class="d-flex justify-content-between fw-bold fs-5 mb-3">
+                    <span>Total</span>
+                    <span id="cartTotal">₦0</span>
+                </div>
+                <button id="clearCartBtn" type="button" class="btn btn-outline-secondary w-100" disabled>
+                    <i class="bi bi-trash"></i> Clear cart
+                </button>
+            </div>
+        </div>
+    </div>
+
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
         <div id="cartToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
             <div class="toast-header">
